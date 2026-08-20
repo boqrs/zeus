@@ -4,7 +4,7 @@ import (
 	"context"
 	"errors"
 
-	"github.com/zeus/log"
+	"github.com/boqrs/zeus/log"
 	"github.com/spf13/cobra"
 	"github.com/spf13/pflag"
 )

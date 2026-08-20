@@ -6,10 +6,10 @@ import (
 	"os/signal"
 	"syscall"
 
-	"github.com/zeus/cmd"
-	log2 "github.com/zeus/log"
-	"github.com/zeus/pprof"
-	"github.com/zeus/step"
+	"github.com/boqrs/zeus/cmd"
+	log2 "github.com/boqrs/zeus/log"
+	"github.com/boqrs/zeus/pprof"
+	"github.com/boqrs/zeus/step"
 	"github.com/spf13/cobra"
 )
 

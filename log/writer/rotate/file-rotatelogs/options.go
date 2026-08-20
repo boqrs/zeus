@@ -3,7 +3,7 @@ package rotatelogs
 import (
 	"time"
 
-	"github.com/zeus/log/writer/rotate/file-rotatelogs/internal/option"
+	"github.com/boqrs/zeus/log/writer/rotate/file-rotatelogs/internal/option"
 )
 
 const (

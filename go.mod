@@ -1,4 +1,4 @@
-module github.com/zeus
+module github.com/boqrs/zeus
 
 go 1.26.4
 

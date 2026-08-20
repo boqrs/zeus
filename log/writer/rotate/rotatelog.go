@@ -7,7 +7,7 @@ import (
 	"path/filepath"
 	"time"
 
-	rotatelogs2 "github.com/zeus/log/writer/rotate/file-rotatelogs"
+	rotatelogs2 "github.com/boqrs/zeus/log/writer/rotate/file-rotatelogs"
 )
 
 const (

@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	log2 "github.com/zeus/log"
+	log2 "github.com/boqrs/zeus/log"
 	"github.com/spf13/pflag"
 )
 

@@ -6,8 +6,8 @@ import (
 	"os"
 	"sync"
 
-	ginx2 "github.com/zeus/ginx"
-	"github.com/zeus/log"
+	ginx2 "github.com/boqrs/zeus/ginx"
+	"github.com/boqrs/zeus/log"
 	"github.com/gin-gonic/gin"
 	"github.com/spf13/cobra"
 	"github.com/spf13/pflag"

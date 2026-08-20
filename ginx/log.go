@@ -1,7 +1,7 @@
 package ginx
 
 import (
-	log2 "github.com/zeus/log"
+	log2 "github.com/boqrs/zeus/log"
 )
 
 var (

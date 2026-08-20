@@ -6,7 +6,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/zeus/grpool"
+	"github.com/boqrs/zeus/grpool"
 )
 
 type Service struct {

@@ -7,7 +7,7 @@ import (
 	"os/signal"
 	"syscall"
 
-	ginx2 "github.com/zeus/ginx"
+	ginx2 "github.com/boqrs/zeus/ginx"
 	"github.com/gin-gonic/gin"
 )
 
