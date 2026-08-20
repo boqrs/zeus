@@ -6,7 +6,7 @@ import (
 	"reflect"
 	"sync"
 
-	"codeup.aliyun.com/65b21d33076e069afe3d3253/zeus/priorityq"
+	"github.com/zeus/priorityq"
 )
 
 type Steps struct {

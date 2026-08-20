@@ -4,7 +4,7 @@ import (
 	"context"
 	"errors"
 
-	"codeup.aliyun.com/65b21d33076e069afe3d3253/zeus/log"
+	"github.com/zeus/log"
 	"github.com/spf13/cobra"
 	"github.com/spf13/pflag"
 )

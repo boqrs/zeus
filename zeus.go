@@ -6,10 +6,10 @@ import (
 	"os/signal"
 	"syscall"
 
-	"codeup.aliyun.com/65b21d33076e069afe3d3253/zeus/cmd"
-	log2 "codeup.aliyun.com/65b21d33076e069afe3d3253/zeus/log"
-	"codeup.aliyun.com/65b21d33076e069afe3d3253/zeus/pprof"
-	"codeup.aliyun.com/65b21d33076e069afe3d3253/zeus/step"
+	"github.com/zeus/cmd"
+	log2 "github.com/zeus/log"
+	"github.com/zeus/pprof"
+	"github.com/zeus/step"
 	"github.com/spf13/cobra"
 )
 
