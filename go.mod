@@ -3,7 +3,7 @@ module github.com/boqrs/zeus
 go 1.26.4
 
 require (
-	github.com/gin-contrib/timeout v1.2.1
+	github.com/gin-contrib/timeout v0.0.6
 	github.com/gin-gonic/gin v1.12.0
 	github.com/lestrrat-go/strftime v1.2.0
 	github.com/panjf2000/ants/v2 v2.12.1
